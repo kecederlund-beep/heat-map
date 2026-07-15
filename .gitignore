@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+.cache/
+sample_outputs/
+sample_outputs_v2/
+sample_outputs_v3/
+sample_outputs_v4/
+sample_outputs_v5/
+sample_outputs_v6/
+sample_outputs_goal_broadcast/
+outputs/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
